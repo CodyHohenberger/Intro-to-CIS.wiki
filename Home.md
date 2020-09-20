@@ -1,3 +1,3 @@
-Welcome to the Intro-to-CIS wiki!
-# Abstract
-###  The development and advancement of laptops in the past 10 to 15 years 
+# Assignment#1
+## Abstract
+### This project will explain how laptops in the past 10 to 15 years have rapidly improved in quality and convenience. From getting smaller and more compact, to having much faster processors and more storage. Whether you are a student, a businessman, or a traveler, a laptop is the obvious choice when deciding what is best for accessing the programs and software you need for school or work. They are also more affordable than ever and have some amazing price per performance, getting the most of your money. 
