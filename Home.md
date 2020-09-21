@@ -13,3 +13,10 @@ Yes, laptops are great but they do have their flaws. Most of the mobile chipsets
 ## Methodology
 Laptops are some of the most useful mobile devices and have become a staple for college students. Most students prefer something mobile and affordable as opposed to a desktop. They need something they can bring to class, check emails, do projects, and write word documents with. That brings up the topic of laptops becoming more affordable and having better performance for the dollar. The Macbook Air, a very popular choice for most students, in 2010 had a base price of 900 dollars. The 2020 Macbook Air, with much better peripherals, costs just under a thousand dollars. Only a 100 dollar difference in 10 years which is insane when you think about how much better it is in performance. 
 ## Results
+The Macbook Air from 2010 can only have up to 256 gb of storage while the 2020 version can have up to 2 terabytes of storage. Laptops have gotten so much better and they keep improving every year. Reports even indicate that the newest Macbooks will run on an ARM based processor, which is similar to a smart phone. This could be huge for laptops, more than likely pushing the prices to be even more affordable. 
+## Conclusion
+In conclusion, laptops have come really far in the past decade and are on the path to become even better. With the prominence of online learning on the rise, they are becoming a need for most, increasing the demand for improvement.
+## References
+Tinari, George. “The Evolution of the Modern Laptop: From 1982 to Present.” Guiding Tech, 8 Feb. 2018, www.guidingtech.com/61156/evolution-modern-laptop/. 
+Mag, Laptop. “The Best Notebooks of 2010.” Kotaku, 24 Nov. 2010, kotaku.com/the-best-notebooks-of-2010-5697590. 
+AMD Delivers Ultimate Performance and Work Anywhere Flexibility with AMD Ryzen PRO 4000 Series Mobile Processors. 7 May 2020, www.amd.com/en/press-releases/2020-05-07-amd-delivers-ultimate-performance-and-work-anywhere-flexibility-amd-ryzen. 
