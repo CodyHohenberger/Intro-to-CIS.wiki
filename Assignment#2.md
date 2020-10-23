@@ -1,4 +1,7 @@
 # Assignment #2
 ## Introduction
 This report will explain how multi-threading works and how the operating system works together with the CPU. It will give details of what happens within the threads of a CPU and how it helps your computer run more efficiently. 
-##
+### How Multi-threading Works
+In the central processing unit, there is certain number of cores and a certain number of threads. The cores within the CPU each work in conjunction to perform a task. Depending on how many cores you have in your CPU, workload is split up between the cores to execute a specific function, for example, loading up a picture. If you have 4 cores, then the load will split into 4 different sections so the intensity isn't given to just one core. Depending on your CPU, you will either have the same amount of threads for each core you have or you may have 2 threads per core. So, the multi-threading is when there is multiple threads of execution working to complete a task. These threads do not work at the same time but instead switch every little bit to work on multiple tasks at the same time. This is known as concurrent operations. 
+### How the operating system works with the CPU
+The operating system is always executing something, always working with the CPU. You could be doing nothing and it is still working on something. The operating system is stored in your disk drive, either an SSD or Hard Drive. All CPU's are wired with an initial program loader that activates the OS when the computer is switched on. The most important job for the operating system is to manage the CPU. It is important that the operating system organizes the execution of programs so that there is fair use of the CPU cores. 
